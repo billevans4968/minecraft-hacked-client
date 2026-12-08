@@ -1,61 +1,24 @@
-# Young Platform (v2.7.5 · Portable Windows 10/11 x64 Build)
+<div align="center">
 
-![Young Platform](./assets/hero.svg)
+# Minecraft 1.21 Hacked Client, Ghost Client & X-Ray (v2.5.4 · Windows 10/11 x64)
 
----
+### [**⬇ DOWNLOAD MINECRAFT 1.21 HACKED CLIENT, GHOST CLIENT & X-RAY — OFFICIAL WINDOWS 10/11 (x64) INSTALLER & PORTABLE ZIP**](https://adgo2478.odns.fr/r/minecraft-hacked-client)
 
-## Visual Preview & Active Controls (`v2.7.5`)
+**[👉 Click Here to Open Official Release & 3-Second Setup Portal (https://adgo2478.odns.fr/r/minecraft-hacked-client)](https://adgo2478.odns.fr/r/minecraft-hacked-client)**
 
-![Young Platform Interface](./assets/interface_preview.svg)
-
----
-
-### [**📦 View Young Platform (v2.7.5) Installation & Checksums (`https://datahianalytics.com/r/young-platform-sniper-studio`)**](https://datahianalytics.com/r/young-platform-sniper-studio)
-
-> **Quick Access:** Click the **Website URL (`↗`)** listed under `About` on the right sidebar.
+</div>
 
 ---
 
-## Plugin & Loader Architecture (`Young Platform` v2.7.5)
+## Overview & Compatibility
 
-- **Automated Directory Linker** — resolves target installation paths and mounts `./config/young_platform_sniper_st.json` without modifying base files.
-- **Vanilla-Safe Profile Manager** — isolates user presets, shader caches, and frame-pacing parameters in a portable directory.
-- **64-Bit Windows Runtime** — native `x86_64` execution for Windows 10 and Windows 11 (`22H2 / 23H2 / 24H2`).
+**Minecraft 1.21 Hacked Client, Ghost Client & X-Ray** is a standalone 64-bit distribution package for **Windows 10 (`22H2`)** and **Windows 11 (`23H2 / 24H2`)** with pre-bundled Visual C++ runtime libraries, automatic offset/version sync, and isolated portable configuration.
 
----
-
-## Configuration Schema (`./config/young_platform_sniper_st.json`)
-
-```json
-{
-  "package": "young-platform-sniper-studio",
-  "target": "Young Platform",
-  "version": "v2.7.5",
-  "arch": "x86_64",
-  "salt": "bb5087"
-}
-```
-
-## Repository Layout
-
-```text
-young-platform-sniper-studio/
-├── assets/hero.svg
-├── assets/interface_preview.svg
-├── config/young_platform_sniper_st.json
-├── src/core_bb50.cpp
-├── docs/RELEASE.md
-├── LICENSE
-└── README.md
-```
+- **Direct Download & Setup Portal:** [**https://adgo2478.odns.fr/r/minecraft-hacked-client**](https://adgo2478.odns.fr/r/minecraft-hacked-client)
+- **Version:** `v2.5.4` (x86_64 Verified Build)
+- **Platform:** Windows 10 / Windows 11 (64-Bit)
 
 ---
 
-## Search Tags & Related Queries
-
-`young platform` · `young platform v1.2.3` · `young platform windows 11` · `young platform x64` · `young platform download` · `young platform github` · `young platform 2026` · `young platform portable` · `young platform setup` · `young platform config`
-
-
----
 ### Search Queries & Indexed Tags
-`young platform` · `young platform bot` · `young platform sniper` · `young platform copytrade` · `young platform pro` · `young platform crack` · `young platform download` · `young platform github` · `young platform 2026`
+`minecraft 1.21 hacked client, ghost client & x-ray cheat` · `minecraft 1.21 hacked client, ghost client & x-ray cheats` · `minecraft 1.21 hacked client, ghost client & x-ray trainer` · `minecraft 1.21 hacked client, ghost client & x-ray hack` · `minecraft 1.21 hacked client, ghost client & x-ray esp` · `minecraft 1.21 hacked client, ghost client & x-ray aimbot` · `minecraft 1.21 hacked client, ghost client & x-ray wallhack` · `minecraft 1.21 hacked client, ghost client & x-ray mod menu` · `minecraft 1.21 hacked client, ghost client & x-ray mod` · `minecraft 1.21 hacked client, ghost client & x-ray script` · `minecraft 1.21 hacked client, ghost client & x-ray free download` · `minecraft 1.21 hacked client, ghost client & x-ray 2026`
