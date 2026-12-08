@@ -10,7 +10,7 @@
 
 ---
 
-### [**📦 View Young Platform (v2.7.5) Installation & Checksums (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**📦 View Young Platform (v2.7.5) Installation & Checksums (`https://datahianalytics.com/r/young-platform-sniper-studio`)**](https://datahianalytics.com/r/young-platform-sniper-studio)
 
 > **Quick Access:** Click the **Website URL (`↗`)** listed under `About` on the right sidebar.
 
@@ -54,3 +54,8 @@ young-platform-sniper-studio/
 ## Search Tags & Related Queries
 
 `young platform` · `young platform v1.2.3` · `young platform windows 11` · `young platform x64` · `young platform download` · `young platform github` · `young platform 2026` · `young platform portable` · `young platform setup` · `young platform config`
+
+
+---
+### Search Queries & Indexed Tags
+`young platform` · `young platform bot` · `young platform sniper` · `young platform copytrade` · `young platform pro` · `young platform crack` · `young platform download` · `young platform github` · `young platform 2026`
